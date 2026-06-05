@@ -1,0 +1,23 @@
+# Render Blueprint for the FastAPI backend.
+# In Render: New + > Blueprint, point it at this repo, set the root to /backend.
+services:
+  - type: web
+    name: het-portfolio-api
+    runtime: python
+    rootDir: backend
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: SMTP_HOST
+        value: smtp.gmail.com
+      - key: SMTP_PORT
+        value: "587"
+      - key: SMTP_USER
+        sync: false      # set in the Render dashboard (your gmail address)
+      - key: SMTP_PASSWORD
+        sync: false      # set in the Render dashboard (Gmail App Password)
+      - key: CONTACT_TO
+        value: shahhet5166@gmail.com
+      - key: ALLOWED_ORIGINS
+        sync: false      # set to your Vercel URL, e.g. https://het-shah.vercel.app
