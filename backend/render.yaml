@@ -20,4 +20,4 @@ services:
       - key: CONTACT_TO
         value: shahhet5166@gmail.com
       - key: ALLOWED_ORIGINS
-        sync: false      # set to your Vercel URL, e.g. https://het-shah.vercel.app
+        sync: false      # set to your Vercel URL, e.g. https://hetshah.vercel.app

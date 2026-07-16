@@ -83,7 +83,7 @@ git init
 git add .
 git commit -m "Initial portfolio"
 git branch -M main
-git remote add origin https://github.com/hetshah5166/portfolio.git
+git remote add origin https://github.com/hetshahmsbc/portfolio.git
 git push -u origin main
 ```
 
@@ -113,7 +113,7 @@ git push -u origin main
    - **Framework Preset:** Vite (auto-detected)
 4. Add an **Environment Variable**:
    - `VITE_API_URL` = your Render URL from step A (e.g. `https://het-portfolio-api.onrender.com`)
-5. Deploy. You'll get a URL like `https://het-shah.vercel.app`. **This is your live portfolio.** 🎉
+5. Deploy. Name the project `hetshah` so the URL is `https://hetshah.vercel.app`. **This is your live portfolio.** 🎉
 
 ### C. Connect the two (CORS)
 

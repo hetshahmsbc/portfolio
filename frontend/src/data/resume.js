@@ -7,10 +7,10 @@ export const profile = {
   location: 'Ahmedabad, Gujarat, India',
   email: 'shahhet5166@gmail.com',
   phone: '+91 97253 54529',
-  resumeUrl: '/HetShah_Resume.pdf', // place your PDF in /public to enable the download button
+  resumeUrl: '/HetShah_Resume_AI_Engineer.pdf', // PDF lives in frontend/public
   photo: '/profile.jpg', // place your photo at frontend/public/profile.jpg
   socials: {
-    github: 'https://github.com/hetshah5166',
+    github: 'https://github.com/hetshahmsbc',
     linkedin: 'https://www.linkedin.com/in/het-shah', // update to your exact LinkedIn URL
   },
   summary:
@@ -87,7 +87,7 @@ export const projects = [
     description:
       'Web application generating QR codes for any URL with an animated UI. Achieved 500+ generations in the first month after release.',
     tech: ['Bootstrap', 'JavaScript', 'jQuery'],
-    link: 'https://github.com/hetshah5166',
+    link: 'https://github.com/hetshahmsbc',
   },
   {
     name: 'Twitter Sentiment Analysis Dashboard',
