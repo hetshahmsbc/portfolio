@@ -1,4 +1,6 @@
 import Navbar from './components/Navbar'
+import ScrollProgress from './components/ScrollProgress'
+import BackToTop from './components/BackToTop'
 import Hero from './components/Hero'
 import About from './components/About'
 import Experience from './components/Experience'
@@ -11,6 +13,10 @@ import Footer from './components/Footer'
 export default function App() {
   return (
     <>
+      {/* Decorative fixed grid backdrop */}
+      <div className="backdrop-grid" />
+
+      <ScrollProgress />
       <Navbar />
       <main>
         <Hero />
@@ -22,6 +28,7 @@ export default function App() {
         <Contact />
       </main>
       <Footer />
+      <BackToTop />
     </>
   )
 }

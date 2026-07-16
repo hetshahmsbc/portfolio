@@ -27,6 +27,28 @@
     />
 
     <title>Het Shah · AI-Enabled Full Stack Developer</title>
+
+    <!-- Apply saved theme/accent before paint to avoid a flash -->
+    <script>
+      (function () {
+        try {
+          if (localStorage.getItem('theme') === 'light') {
+            document.documentElement.classList.add('light')
+          }
+          var map = {
+            cyan: ['34 211 238', '168 85 247'],
+            emerald: ['16 185 129', '45 212 191'],
+            blue: ['59 130 246', '99 102 241'],
+            sunset: ['251 146 60', '244 114 182'],
+          }
+          var a = map[localStorage.getItem('accent')]
+          if (a) {
+            document.documentElement.style.setProperty('--accent-1', a[0])
+            document.documentElement.style.setProperty('--accent-2', a[1])
+          }
+        } catch (e) {}
+      })()
+    </script>
   </head>
   <body>
     <div id="root"></div>

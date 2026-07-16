@@ -3,9 +3,9 @@ import { profile } from '../data/resume'
 
 export default function Footer() {
   return (
-    <footer className="border-t border-white/5 py-10">
+    <footer className="border-t border-line/5 py-10">
       <div className="mx-auto flex max-w-5xl flex-col items-center gap-4 px-6 text-center">
-        <div className="flex items-center gap-5 text-xl text-slate-400">
+        <div className="flex items-center gap-5 text-xl text-muted">
           <a href={profile.socials.github} target="_blank" rel="noreferrer" aria-label="GitHub" className="transition-colors hover:text-accent-cyan">
             <FiGithub />
           </a>
@@ -16,7 +16,7 @@ export default function Footer() {
             <FiMail />
           </a>
         </div>
-        <p className="text-sm text-slate-500">
+        <p className="text-sm text-faint">
           Designed &amp; built by {profile.name} · Built with React, Tailwind &amp; FastAPI
         </p>
       </div>

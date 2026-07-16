@@ -11,7 +11,12 @@ export default function Section({ id, kicker, title, children }) {
         transition={{ duration: 0.5 }}
       >
         {kicker && <span className="section-kicker">{kicker}</span>}
-        {title && <h2 className="section-title">{title}</h2>}
+        {title && (
+          <>
+            <h2 className="section-title !mb-0">{title}</h2>
+            <div className="mt-3 h-1 w-16 rounded-full bg-accent-gradient" />
+          </>
+        )}
         <div className="mt-8">{children}</div>
       </motion.div>
     </section>

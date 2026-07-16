@@ -40,7 +40,7 @@ export default function Contact() {
       <div className="grid gap-10 md:grid-cols-2">
         {/* Left: intro + direct links */}
         <div>
-          <p className="text-lg leading-relaxed text-slate-400">
+          <p className="text-lg leading-relaxed text-muted">
             I'm open to junior software / full stack developer roles and interesting AI
             automation projects. Drop a message and I'll reply as soon as I can.
           </p>
@@ -48,14 +48,14 @@ export default function Contact() {
           <div className="mt-8 space-y-4">
             <a
               href={`mailto:${profile.email}`}
-              className="flex items-center gap-3 text-slate-300 transition-colors hover:text-accent-cyan"
+              className="flex items-center gap-3 text-body transition-colors hover:text-accent-cyan"
             >
               <FiMail className="text-accent-cyan" /> {profile.email}
             </a>
-            <p className="flex items-center gap-3 text-slate-300">
+            <p className="flex items-center gap-3 text-body">
               <FiMapPin className="text-accent-cyan" /> {profile.location}
             </p>
-            <div className="flex items-center gap-5 pt-2 text-2xl text-slate-400">
+            <div className="flex items-center gap-5 pt-2 text-2xl text-muted">
               <a href={profile.socials.github} target="_blank" rel="noreferrer" aria-label="GitHub" className="transition-colors hover:text-accent-cyan">
                 <FiGithub />
               </a>
@@ -69,7 +69,7 @@ export default function Contact() {
         {/* Right: form */}
         <form onSubmit={onSubmit} className="card space-y-4">
           <div>
-            <label htmlFor="name" className="mb-1 block text-sm font-medium text-slate-300">
+            <label htmlFor="name" className="mb-1 block text-sm font-medium text-body">
               Name
             </label>
             <input
@@ -79,12 +79,12 @@ export default function Contact() {
               required
               value={form.name}
               onChange={onChange}
-              className="w-full rounded-lg border border-white/10 bg-ink-900 px-4 py-2.5 text-white outline-none transition-colors focus:border-accent-cyan"
+              className="w-full rounded-lg border border-line/10 bg-page px-4 py-2.5 text-heading outline-none transition-colors focus:border-accent-cyan"
               placeholder="Your name"
             />
           </div>
           <div>
-            <label htmlFor="email" className="mb-1 block text-sm font-medium text-slate-300">
+            <label htmlFor="email" className="mb-1 block text-sm font-medium text-body">
               Email
             </label>
             <input
@@ -94,12 +94,12 @@ export default function Contact() {
               required
               value={form.email}
               onChange={onChange}
-              className="w-full rounded-lg border border-white/10 bg-ink-900 px-4 py-2.5 text-white outline-none transition-colors focus:border-accent-cyan"
+              className="w-full rounded-lg border border-line/10 bg-page px-4 py-2.5 text-heading outline-none transition-colors focus:border-accent-cyan"
               placeholder="you@example.com"
             />
           </div>
           <div>
-            <label htmlFor="message" className="mb-1 block text-sm font-medium text-slate-300">
+            <label htmlFor="message" className="mb-1 block text-sm font-medium text-body">
               Message
             </label>
             <textarea
@@ -109,7 +109,7 @@ export default function Contact() {
               rows={4}
               value={form.message}
               onChange={onChange}
-              className="w-full resize-none rounded-lg border border-white/10 bg-ink-900 px-4 py-2.5 text-white outline-none transition-colors focus:border-accent-cyan"
+              className="w-full resize-none rounded-lg border border-line/10 bg-page px-4 py-2.5 text-heading outline-none transition-colors focus:border-accent-cyan"
               placeholder="Tell me about the role or project…"
             />
           </div>

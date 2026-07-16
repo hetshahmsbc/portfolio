@@ -11,12 +11,12 @@ export default function EducationAndCerts() {
           <div className="mb-3 flex items-center gap-2 text-accent-cyan">
             <FiBookOpen /> <span className="font-mono text-sm uppercase tracking-wider">Education</span>
           </div>
-          <h3 className="text-lg font-bold text-white">{education.degree}</h3>
-          <p className="mt-1 text-slate-300">{education.institution}</p>
-          <p className="mt-1 font-mono text-sm text-slate-500">
+          <h3 className="text-lg font-bold text-heading">{education.degree}</h3>
+          <p className="mt-1 text-body">{education.institution}</p>
+          <p className="mt-1 font-mono text-sm text-faint">
             {education.period} · {education.grade}
           </p>
-          <p className="mt-3 text-sm leading-relaxed text-slate-400">{education.details}</p>
+          <p className="mt-3 text-sm leading-relaxed text-muted">{education.details}</p>
         </div>
 
         {/* Achievements */}
@@ -26,7 +26,7 @@ export default function EducationAndCerts() {
           </div>
           <ul className="space-y-3">
             {achievements.map((a, i) => (
-              <li key={i} className="flex gap-2 text-sm leading-relaxed text-slate-400">
+              <li key={i} className="flex gap-2 text-sm leading-relaxed text-muted">
                 <FiCheckCircle className="mt-0.5 h-4 w-4 flex-shrink-0 text-accent-violet" />
                 <span>{a}</span>
               </li>
@@ -42,7 +42,7 @@ export default function EducationAndCerts() {
         </div>
         <div className="grid gap-x-6 gap-y-2 sm:grid-cols-2">
           {certifications.map((c) => (
-            <div key={c} className="flex gap-2 text-sm text-slate-400">
+            <div key={c} className="flex gap-2 text-sm text-muted">
               <span className="mt-2 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-accent-cyan" />
               <span>{c}</span>
             </div>

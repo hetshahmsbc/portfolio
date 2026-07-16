@@ -8,13 +8,27 @@ export const profile = {
   email: 'shahhet5166@gmail.com',
   phone: '+91 97253 54529',
   resumeUrl: '/HetShah_Resume.pdf', // place your PDF in /public to enable the download button
+  photo: '/profile.jpg', // place your photo at frontend/public/profile.jpg
   socials: {
     github: 'https://github.com/hetshah5166',
     linkedin: 'https://www.linkedin.com/in/het-shah', // update to your exact LinkedIn URL
   },
   summary:
     'Results-driven B.Tech Information Technology graduate (CGPA 9.20/10) with 20+ months of hands-on industry experience building .NET Core web applications and responsive frontends for real-world, client-facing products. I actively leverage AI tools — Claude Code, ChatGPT Pro, and the Anthropic API — to automate repetitive workflows like client email triage, ticket responses, and daily work logs, compressing hours of manual effort into minutes.',
+  // Phrases that rotate in the hero headline
+  roles: [
+    'AI-augmented web apps.',
+    '.NET Core platforms.',
+    'agentic workflows.',
+    'React frontends.',
+  ],
 }
+
+// Skills you're actively levelling up. Tweak `level` (0–100) to your comfort.
+export const learning = [
+  { name: 'Python', level: 65, note: 'FastAPI, automation & scripting' },
+  { name: 'React', level: 72, note: 'Hooks, component design & animation' },
+]
 
 export const stats = [
   { value: '20+', label: 'Months of industry experience' },
